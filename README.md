@@ -79,7 +79,7 @@ cd your-portfolio
 Just open `index.html`:
 
 * Double-click the file, **or**
-* Serve with a local server (recommended):
+* Serve with a local server (recommended): 
 
 ```bash
 npx serve .
@@ -142,7 +142,7 @@ Modify job history, links, and skills.
 
 ### **Netlify**
 
-Drag & drop the folder into 
+Drag & drop the folder into:  https://merilmanagase19-lang.github.io/myportfolioweb.io/
 ### **Vercel**
 
 ```bash
